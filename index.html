@@ -1,77 +1,87 @@
 <!DOCTYPE html>
-<!-- WD Lesson 2.6: 
-     How can we create a website?
-     How can we add CSS to a web page? -->
 
-<!-- Resources 
+
+ <!-- Resources 
      https://slickplan.com/blog/types-of-website-structure 
      https://www.w3schools.com/css/css_website_layout.asp
      https://www.w3schools.com/css/default.asp 
      https://www.w3schools.com/css/css_howto.asp
--->
+--> 
 <html>
   <head>
-    <title>WD Lesson 2.6 Practical</title>
+    <title>homepage</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
     <script src="script.js"></script>
     <style>
-      /* Challenge 6: Using internal styling,  change the color of the web page.
+      body{
+        background-color: #eee8d2;
+        body {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #f1f1f1;
+  padding: 10px;
+  text-align: center;
 
       
 
-      /* Further challenges are located in style.css  */
+      /*  backgroundcolor  */
 
-      body{
-        background-color: beige;
-      }
+     
+}
 
-      /* Challenge 12: Create the other pages in the sitemap using index.html as the template. 
-                       Modify the heading in the banner container appropriately to match the topic of the web page.
-                       Modify the image included to match the topic of the web page.
-                       Provide an appropriate paragraph to the main container to match the topic of the web page.
+</style>
+</head>
+      
 
-      */
+     
       
     </style>
   </head>
   <body>
-    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
+
+     <script src="script.js"></script>
+  
+    <!-- NAVIGATION BAR -->
      <nav>
       <a href="index.html"> home page
       </a>
 
-      <a href="html.html"> HTML
+      <a href="culture.html"> Culture
       </a>
 
-      <a href="css.html"> css
+      <a href="architecture.html"> architecture
       </a>
 
-      <a href="js.html"> js
+      <a href="Food.html"> Food
       </a>
-
-
-
-
 
      </nav>
 
     <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
-     <div>
-      <h1 class="banner">Web Development</h1>
-     </div>
+    <!-- <div>
+      <h1 class="banner">homepage</h1>
+     </div>.-->
+    
 
-    <div class="main">
+
+
+    
       <!-- Challenge 3: Add the image of webicons.png-->
-      <img src="webicons.png" style="height:300px">
+      <img src="turkey_banner.jpg" style="height:300px">
       
       <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
 
        
 
-      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
+      <!-- PARAGRAPH EXPLAING THE HOM-PAGE -->
 
       <p>
-        Together, HTML, CSS, and JavaScript work in harmony to create engaging and interactive web experiences. HTML provides the structure, CSS enhances the visual appeal, and JavaScript adds functionality and interactivity, making the web more dynamic and user-friendly.
+        Turkey is a transcontinental country in both Europe and Asia.Most of Turkey lies in Western Asia; a smaller part is in South-Eastern Europe.
+It shares borders with eight countries, including Greece, Bulgaria, and Iran., spanning eleven time zones. One thing that’s special about the country is the fact that Istanbul is the only city in the world which straddles two continents: Europe and Asia
+
       </p>
 
     </div>
