@@ -1,24 +1,36 @@
+.container{
+  display:flex;
+}
+
+
 body {
   margin: 40;
   padding: 30;
   font-family:sans-serif;
 }
-nav {
-  margin: 50;
-  padding: 10;
-  overflow: hidden;
-  background-color: whitesmoke;
-  float: center;
+nav a {
+  flex:1;
+  text-align: center;
+  text-decoration: none;
+  font-size: 30pt;
+  background-color: floralwhite;
+  
 }
 
-.banner a {
-  display: block;
-  color: white;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
+.banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: -webkit-linear-gradient(#7a2a3d,#c4a69f);
+  border-radius: 25px;
+  margin: 30px;
+  padding: 10px;
 }
 
 nav:hover {
   background-color: gainsboro;
+ 
+}
+#banner{
+  font-size: 50pt;
 }
