@@ -1,27 +1,17 @@
-  /*  backgroundcolor  */
-
- /*{
-  margin: 0;
-  padding: 0;
+body {
+  margin: 40;
+  padding: 30;
+  font-family:sans-serif;
 }
-
-h2, p {
-  margin: 10px;
-}
-
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
+nav {
+  margin: 50;
+  padding: 10;
   overflow: hidden;
-  background-color: #333333;
+  background-color: whitesmoke;
+  float: center;
 }
 
-ul li {
-  float: left;
-}
-
-ul li a {
+.banner a {
   display: block;
   color: white;
   text-align: center;
@@ -29,6 +19,6 @@ ul li a {
   text-decoration: none;
 }
 
-ul li a:hover {
-  background-color: #111111;
-*/
+nav:hover {
+  background-color: gainsboro;
+}
