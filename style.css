@@ -1,5 +1,7 @@
 .container{
   display:flex;
+ 
+  
 }
 
 
@@ -7,6 +9,7 @@ body {
   margin: 40;
   padding: 30;
   font-family:sans-serif;
+  color:black;
 }
 nav a {
   flex:1;
@@ -14,6 +17,8 @@ nav a {
   text-decoration: none;
   font-size: 30pt;
   background-color: floralwhite;
+  border:solid #7a2a3d 2px;
+  
   
 }
 
@@ -25,18 +30,17 @@ nav a {
   border-radius: 25px;
   margin: 30px;
   padding: 10px;
+  
 }
 
-nav:hover {
-  background-color: gainsboro;
- 
-}
+
 #banner{
   font-size: 50pt;
 }
-#borderimg { 
-  border: 10px solid transparent;
-  padding: 15px;
-  border-image-source: url(border.png);  
-  border-image-slice: 30;
+
+#cultureTextBox{
+  p{
+    font-size: 30px;
+  }
 }
+   
