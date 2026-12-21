@@ -26,7 +26,7 @@ body {
   font-size: 50pt;
 }
 
-/* NAVIGATION BAR */
+/* NAVIGATION BAR  */
 nav {
   display: flex;
 }
@@ -48,7 +48,7 @@ nav a:hover {
   color: white;
 }
 
-/* IMAGE AND TEXT SECTIONS */
+/* IMAGE AND TEXT parts of the website */
 .turkeytext {
   display: flex;
   align-items: center;
@@ -144,5 +144,18 @@ nav a:hover {
 .ContainerArchitecture p{
    font-size: 23px;
     margin: 10px;
+}
+
+/*gallery style*/
+.gallery{
+   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.galleryItems{
+    margin: 5px;
+  border: 1px solid #ccc;
+  width: 180px;
 }
 
