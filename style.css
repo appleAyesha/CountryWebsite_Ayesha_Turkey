@@ -65,6 +65,11 @@ nav a:hover {
   
 }
 
+.turkeytext img:hover{
+ filter: grayscale(100%);
+  transition: filter 0.5s;
+}
+
 .turkeytext p {
   font-size: 25px;
   margin: 10px;
@@ -98,7 +103,9 @@ nav a:hover {
   align-items: center;
   font-size: 35px;
 }
-
+.FoodContainer img:hover{
+ transform: scaleX(-1);
+}
 /* editing the culture page n stuff */
 .EvilEye{
   background-color: floralwhite;
