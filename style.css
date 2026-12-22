@@ -103,6 +103,8 @@ nav a:hover {
   align-items: center;
   font-size: 35px;
 }
+
+/* the w3 page i used for this https://www.w3schools.com/css/tryit.asp?filename=trycss_image_flip*/
 .FoodContainer img:hover{
  transform: scaleX(-1);
 }
@@ -147,15 +149,51 @@ nav a:hover {
 }
 
 /*gallery style*/
+.galleryText{
+  text-align: center;
+    color: #7a2a3d;
+    font-size: 35px;
+    margin: 40px;
+}
+
 .gallery{
-   display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px;
+    flex-direction:column
+}
+.galleryItem{
+    width: 250px;
+    background-color: floralwhite;
+    border: 2px solid #c4a69f;
+    border-radius: 10px;
+    
+    text-align: center;
+    box-shadow: 5px 5px 10px #c4a69f;
+    
+}
+.galleryItem{
+   width: 100%;
+  height: auto;
+}
+.desc {
+    padding: 15px;
+    font-size: 20px;
+    color: #7a2a3d;
 }
 
-.galleryItems{
-    margin: 5px;
-  border: 1px solid #ccc;
-  width: 180px;
+#Picture1 img:hover{
+  filter:contrast(50%)
+
+}
+#Picture2 img:hover{
+  filter:brightness(110%)
+}
+#Picture3 img:hover{
+  filter:saturate(200%)
 }
 
+#Picture4 img:hover{
+  filter:sepia(86%)
+}
